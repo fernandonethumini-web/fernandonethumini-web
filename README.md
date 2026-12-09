@@ -52,8 +52,7 @@
 | Qualification | Institution | Status |
 |---|---|---|
 | BSc in Information Technology | Japanese IT University in Sri Lanka | Ongoing |
-| G.C.E. Advanced Level | Convent of Our Lady of Victories - Moratuwa
-| Completed |
+| G.C.E. Advanced Level | Convent of Our Lady of Victories - Moratuwa| Completed |
 
 ---
 
