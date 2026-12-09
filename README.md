@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <img width=643 height=360 scr="https://github.com/user-attachments/assets/3c72b0e7-14ec-46bf-b593-ae8ec49ff7be" />
-">
+
 
 ### Hi! I'm Nethumini Fernando
  #### Learning, growing, and working towards a career in Software Engineering.
