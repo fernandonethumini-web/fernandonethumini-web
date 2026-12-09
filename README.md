@@ -36,7 +36,8 @@
 <!-- ABOUT ME -->
 ## 🙋‍♂️ About Me
 
-- 🎓 I am an undergraduate student at **YOUR UNIVERSITY**.
+- 🎓 I am an undergraduate student at **LNBTI | Japanese IT University in Sri Lanka
+**.
 - 💻 Interested in Software Development and Technology.
 - 🌱 Currently learning **Python, Java, SQL, and Web Development**.
 - 🔭 Working on academic and personal projects.
@@ -51,8 +52,9 @@
 
 | Qualification | Institution | Status |
 |---|---|---|
-| BSc in Information Technology | YOUR UNIVERSITY | Ongoing |
-| G.C.E. Advanced Level | YOUR SCHOOL | Completed |
+| BSc in Information Technology | Japanese IT University in Sri Lanka | Ongoing |
+| G.C.E. Advanced Level | Convent of Our Lady of Victories - Moratuwa
+| Completed |
 
 ---
 
