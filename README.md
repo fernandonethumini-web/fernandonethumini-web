@@ -36,8 +36,7 @@
 <!-- ABOUT ME -->
 ## 🙋‍♂️ About Me
 
-- 🎓 I am an undergraduate student at **LNBTI | Japanese IT University in Sri Lanka
-**.
+- 🎓 I am an undergraduate student at **LNBTI | Japanese IT University in Sri Lanka**.
 - 💻 Interested in Software Development and Technology.
 - 🌱 Currently learning **Python, Java, SQL, and Web Development**.
 - 🔭 Working on academic and personal projects.
