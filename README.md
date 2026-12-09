@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<img width=1536 height=464 scr="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzi0a84llhZw6SLpHopIr8u1myX0HfP1IkMmYDSR90Ixzi7w0EerS69WHP&s=10">
+<img width=643 height=360 scr="https://t3.ftcdn.net/jpg/12/47/23/94/360_F_1247239464_cPxbEXhhtQT8OPpsx8P55sBSxq7iecS3.jpg">
 
 ### Hi! I'm Nethumini Fernando
  #### Learning, growing, and working towards a career in Software Engineering.
