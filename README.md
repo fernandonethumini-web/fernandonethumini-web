@@ -20,7 +20,7 @@
 </p>
 
 <!-- ANIMATED INTRODUCTION -->
-<h1 align="center">Hi 👋, I'm YOUR_NAME</h1>
+<h1 align="center">Hi 👋, I'm Nethumnimni Fernando</h1>
 
 <h3 align="center">
   A Passionate IT Student | Developer | Technology Enthusiast
